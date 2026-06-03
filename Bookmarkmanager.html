@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmark Manager</title>
+  <style>
+    * {
+      margin: 2px;
+      padding: 0px;
+      text-align: center;
+
+    }
+
+    a:hover {
+      background-color: rgb(8, 208, 38);
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+      border-radius: 5px;
+      padding: 5px;
+
+
+    }
+
+    .rotate {
+      transform: rotate(0);
+      transition: transform 0.5s ease;
+    }
+
+    body {
+      background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGFwdG9wJTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60");
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    .harry {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-style: oblique;
+      font-weight: bold;
+      text-decoration: double underline;
+      line-height: 0.5;
+    }
+
+    .supersimple {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-style: oblique;
+      font-weight: bold;
+      text-decoration: wavy underline;
+      font-size: 13px;
+      line-height: 0.7;
+    }
+
+    .courses>div {
+      margin: 17px;
+      border: 2px solid black;
+    }
+  </style>
+</head>
+
+<body class="courses">
+  <h1>Do the following tasks below</h1>
+  <p>Here are the tasks:</p>
+  <div class="harry">
+
+    <p class="ani"><a style="background-color:rgb(255, 0, 0); color:rgb(5, 1, 1)" target="_blank"
+        href="https://www.youtube.com/watch?v=7AgEjgUtho4&list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w&index=39">
+        <h2>SIGMA DEV</h2>
+      </a><br></p>
+
+
+    <p><a style="background-color:rgb(255, 0, 0); color:rgb(5, 1, 1)" target="_blank"
+        href="https://github.com/CodeWithHarry/Sigma-Web-Dev-Course">
+        <h4>CHEAT SHEET DEV COURSE</h4>
+      </a><br></p>
+
+    <p><a style="background-color:rgb(255, 0, 0); color:rgb(5, 1, 1)" target="_blank"
+        href="https://www.codewithharry.com/tutorials">
+        <h4>CHEAT SHEET DEV COURSE</h4>
+      </a><br></p>
+  </div>
+
+  <div class="supersimple">
+    <p><a style="background-color:rgb(25, 0, 255); color:rgb(255, 255, 255)" target="_blank"
+        href="https://youtu.be/G3e-cpL7ofc?si=GVs49B_FiwXAQZuH">
+        <h1 style="text-decoration: wavy underline; color:blue;">Another course</h1>
+      </a><br></p>
+    <p>
+    <h4 style="color:blue;">&gt;&gt;by supersimple dev</h4>
+    </p>
+  </div>
+
+  <script>alert("Yo Yoooooo  \n attriksparkz (Mahadi), \n Ready to complete today's drill !!!! \n \n you got it buddy!! "); </script>
+
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .box {
+      height: 121px;
+      width: 121px;
+      /* background: url(sleepycat.png) ; */
+      border-radius: 70px;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+      animation: animateX 10s linear infinite alternate, animateY 0.5s ease-out infinite alternate;
+    }
+
+    .container {
+      background: url(sleepycat.png);
+      border-radius: 20px;
+      border:none;
+      position: relative;
+      height: 80vh;
+      width: 100vw;
+      background-color: blue;
+    }
+
+    @keyframes animateX {
+      from {
+        left: 0;
+      }
+
+      to {
+        left: 100%;
+      }
+
+    }
+
+    @keyframes animateY {
+      from {
+        bottom: 0;
+      }
+
+      to {
+        bottom: 70%;
+      }
+
+    }
+
+    .daddy {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container .box img {
+      height: 121px;
+      width: 121px;
+      /* background: url(sleepycat.png) ; */
+      border-radius: 70px;
+    }
+  </style>
+  <style>
+    .container .box2 img {
+      height: 121px;
+      width: 121px;
+      /* background: url(sleepycat.png) ; */
+      border-radius: 70px;
+    }
+
+    .box2 {
+      height: 121px;
+      width: 121px;
+      /* background: url(sleepycat.png) ; */
+      border-radius: 70px;
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+      animation: animateX2 10s linear infinite alternate, animateY2 0.5s ease-out infinite alternate;
+    }
+
+    @keyframes animateX2 {
+      from {
+        right: 0;
+      }
+
+      to {
+        right: 100%;
+      }
+
+    }
+
+    @keyframes animateY2 {
+      from {
+        bottom: 0;
+      }
+
+      to {
+        bottom: 70%;
+      }
+    }
+    .daddy{
+      border:0px;
+      border-radius: 20px;
+    }
+  </style>
+
+</head>
+
+<body>
+  <div class="daddy">
+    <div class="container">
+
+      <div class="box">
+        <img src="me.png"><img>
+      </div>
+      <div class="box2">
+        <img src="me.png"><img>
+      </div>
+    </div>
+  </div>
+  <!-- 
+   
+     -->
+</body>
+
+</html>
